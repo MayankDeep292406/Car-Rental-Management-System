@@ -1,2 +1,2 @@
 # Car-Rental-Management-System
-mongodb+srv://mk0958684:<db_password>@cluster0.iwzfkgp.mongodb.net/
+mongodb+srv://<db_username>:<db_password>@cluster1.9y41zxe.mongodb.net/?appName=Cluster1
