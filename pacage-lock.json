@@ -1,0 +1,129 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "lockfileVersion": 3,
+  "requires": true,
+  "packages": {
+    "": {
+      "name": "backend",
+      "version": "1.0.0",
+      "dependencies": {
+        "bcryptjs": "^2.4.3",
+        "cors": "^2.8.5",
+        "dotenv": "^16.3.1",
+        "express": "^4.18.2",
+        "jsonwebtoken": "^9.0.2",
+        "mongoose": "^7.5.1"
+      }
+    },
+    "node_modules/bcryptjs": {
+      "version": "2.4.3",
+      "resolved": "https://registry.npmjs.org/bcryptjs/-/bcryptjs-2.4.3.tgz",
+      "integrity": "sha512-2Z+g0IVsmCk7MXFhV6w4nEzX+UXaJ9+c4tx4Ibq3kFk3ziS4Rj1X+3puhxtKn6/kw2f8wT8zF9oZh5IUyYQuYg=="
+    },
+    "node_modules/cors": {
+      "version": "2.8.5",
+      "resolved": "https://registry.npmjs.org/cors/-/cors-2.8.5.tgz",
+      "integrity": "sha512-CJxgtRjYcbhtoxV4S6yU29qK0k0kK64e2xHCZg0i7g5xgD8hGH+0H50V36ReH6qkZ5GHN52aLwnSBBf6wR9Yng==",
+      "dependencies": {
+        "object-assign": "^4.1.1"
+      }
+    },
+    "node_modules/dotenv": {
+      "version": "16.3.1",
+      "resolved": "https://registry.npmjs.org/dotenv/-/dotenv-16.3.1.tgz",
+      "integrity": "sha512-xH5+8K9XZz9aIuw+KFpaznq7zRvxZgL0YfU3xYtFnRYCzK8vn1QCVluHDCV0+N0R1F+K6Cw6hFVX9vSt+2bRzA=="
+    },
+    "node_modules/express": {
+      "version": "4.18.2",
+      "resolved": "https://registry.npmjs.org/express/-/express-4.18.2.tgz",
+      "integrity": "sha512-ZVtI5Z2kU8F7QZV+Xj5D4qZ5MQmR0EY+l9QfHPC0vlB3k8Vg1+Kx2ZG/6c0BhV2bJ2cYbtYpDyoQEpqR4p9Z5A==",
+      "dependencies": {
+        "accepts": "~1.3.8",
+        "array-flatten": "1.1.1",
+        "body-parser": "1.20.2",
+        "content-disposition": "0.5.4",
+        "content-type": "~1.0.4",
+        "cookie": "0.5.0",
+        "debug": "2.6.9",
+        "depd": "~2.0.0",
+        "encodeurl": "~1.0.2",
+        "escape-html": "~1.0.3",
+        "etag": "~1.8.1",
+        "finalhandler": "1.2.0",
+        "fresh": "0.5.2",
+        "merge-descriptors": "1.0.1",
+        "methods": "~1.1.2",
+        "on-finished": "~2.4.1",
+        "parseurl": "~1.3.3",
+        "path-to-regexp": "0.1.7",
+        "proxy-addr": "~2.0.7",
+        "qs": "6.11.2",
+        "range-parser": "~1.2.1",
+        "safe-buffer": "5.2.1",
+        "send": "0.18.0",
+        "serve-static": "1.15.0",
+        "setprototypeof": "1.2.0",
+        "statuses": "~2.0.1",
+        "type-is": "~1.6.18",
+        "utils-merge": "1.0.1",
+        "vary": "~1.1.2"
+      }
+    },
+    "node_modules/jsonwebtoken": {
+      "version": "9.0.2",
+      "resolved": "https://registry.npmjs.org/jsonwebtoken/-/jsonwebtoken-9.0.2.tgz",
+      "integrity": "sha512-U7y6uuh1j8k1w1lHXyNd25Zp1/3V9H3OqzIdocJbFYtz2vC++8t3+dSM+6ZdV3dYhcyVx1y+X2pM1zcrG7Lzmw=="
+    },
+    "node_modules/mongoose": {
+      "version": "7.5.1",
+      "resolved": "https://registry.npmjs.org/mongoose/-/mongoose-7.5.1.tgz",
+      "integrity": "sha512-E+ZUGcdZcRLC4ckh9gf8duC8+RZdKxlyq0+Hss8KJxK+K6pcCrJ6p+4UfkuL2Tq7rF2zZ8BnsF+PzCPOvnO2ng=="
+    },
+    "node_modules/nodemon": {
+      "version": "3.0.2",
+      "resolved": "https://registry.npmjs.org/nodemon/-/nodemon-3.0.2.tgz",
+      "integrity": "sha512-/Tn6yKQm2t8xJH0e1Bx2Q6gjk9qJGxI3o3Vx2lA+I9jY9u4S0WZCwZyt1n2lK35G9Kz5lI1ZJpDcSknIuExXJQ==",
+      "bin": {
+        "nodemon": "bin/nodemon.js"
+      }
+    }
+  },
+  "dependencies": {
+    "bcryptjs": {
+      "version": "2.4.3",
+      "resolved": "https://registry.npmjs.org/bcryptjs/-/bcryptjs-2.4.3.tgz",
+      "integrity": "sha512-2Z+g0IVsmCk7MXFhV6w4nEzX+UXaJ9+c4tx4Ibq3kFk3ziS4Rj1X+3puhxtKn6/kw2f8wT8zF9oZh5IUyYQuYg=="
+    },
+    "cors": {
+      "version": "2.8.5",
+      "resolved": "https://registry.npmjs.org/cors/-/cors-2.8.5.tgz",
+      "integrity": "sha512-CJxgtRjYcbhtoxV4S6yU29qK0k0kK64e2xHCZg0i7g5xgD8hGH+0H50V36ReH6qkZ5GHN52aLwnSBBf6wR9Yng=="
+    },
+    "dotenv": {
+      "version": "16.3.1",
+      "resolved": "https://registry.npmjs.org/dotenv/-/dotenv-16.3.1.tgz",
+      "integrity": "sha512-xH5+8K9XZz9aIuw+KFpaznq7zRvxZgL0YfU3xYtFnRYCzK8vn1QCVluHDCV0+N0R1F+K6Cw6hFVX9vSt+2bRzA=="
+    },
+    "express": {
+      "version": "4.18.2",
+      "resolved": "https://registry.npmjs.org/express/-/express-4.18.2.tgz",
+      "integrity": "sha512-ZVtI5Z2kU8F7QZV+Xj5D4qZ5MQmR0EY+l9QfHPC0vlB3k8Vg1+Kx2ZG/6c0BhV2bJ2cYbtYpDyoQEpqR4p9Z5A=="
+    },
+    "jsonwebtoken": {
+      "version": "9.0.2",
+      "resolved": "https://registry.npmjs.org/jsonwebtoken/-/jsonwebtoken-9.0.2.tgz",
+      "integrity": "sha512-U7y6uuh1j8k1w1lHXyNd25Zp1/3V9H3OqzIdocJbFYtz2vC++8t3+dSM+6ZdV3dYhcyVx1y+X2pM1zcrG7Lzmw=="
+    },
+    "mongoose": {
+      "version": "7.5.1",
+      "resolved": "https://registry.npmjs.org/mongoose/-/mongoose-7.5.1.tgz",
+      "integrity": "sha512-E+ZUGcdZcRLC4ckh9gf8duC8+RZdKxlyq0+Hss8KJxK+K6pcCrJ6p+4UfkuL2Tq7rF2zZ8BnsF+PzCPOvnO2ng=="
+    },
+    "nodemon": {
+      "version": "3.0.2",
+      "resolved": "https://registry.npmjs.org/nodemon/-/nodemon-3.0.2.tgz",
+      "integrity": "sha512-/Tn6yKQm2t8xJH0e1Bx2Q6gjk9qJGxI3o3Vx2lA+I9jY9u4S0WZCwZyt1n2lK35G9Kz5lI1ZJpDcSknIuExXJQ=="
+    }
+  }
+}
